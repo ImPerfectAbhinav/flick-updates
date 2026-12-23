@@ -3,19 +3,17 @@
     <channel>
         <title>Flick</title>
         <item>
-            <title>1.0.0</title>
-            <pubDate>Wed, 23 Dec 2026 22:26:16 +0530</pubDate>
-            <sparkle:version>15</sparkle:version>
-            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <title>1.0.1</title>
+            <pubDate>Wed, 23 Dec 2026 23:08:34 +0530</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Flick 1.0.0 Premium beta
+            <description sparkle:format="markdown"><![CDATA[## What’s new
 
-- Updated lock-screen clock and Dev slider defaults.
-- Existing clock and Dev slider values are updated once, including saved clock-style profiles. You can adjust them again afterward.
-- Supports Apple silicon Macs running macOS 26 or later.
+- Always On Display brightness now dims and returns to your previous level more gradually.
 ]]></description>
-            <enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.0/Flick-1.0.0.zip" length="83210111" type="application/octet-stream" sparkle:edSignature="U8kO0FGNoEh70dXG524P6PIcpTLkCWnFGvWRGZzhG4syidKnIZmRPSb70Emurqd84XOOkxZU87Bc1x5/kgR7AQ=="/>
+            <enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.1/Flick-1.0.1.zip" length="83210018" type="application/octet-stream" sparkle:edSignature="pmBv4PEfZ56fZuZ/0MWu6iOVctK67Sbi7MMTkCvrsJiZiB6aR/v7Pf7lbGD1jxHbZ/i8bGqvFCQP5IpzollRCw=="/>
         </item>
     </channel>
 </rss>
