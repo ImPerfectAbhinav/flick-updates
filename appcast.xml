@@ -3,17 +3,17 @@
     <channel>
         <title>Flick</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Wed, 23 Dec 2026 23:08:34 +0530</pubDate>
-            <sparkle:version>16</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.0.3</title>
+            <pubDate>Thu, 24 Dec 2026 16:06:06 +0530</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## What’s new
+            <description sparkle:format="markdown"><![CDATA[## Flick 1.0.3
 
-- Always On Display brightness now dims and returns to your previous level more gradually.
+- Moves future update delivery to the private GitHub release service.
 ]]></description>
-            <enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.1/Flick-1.0.1.zip" length="83210018" type="application/octet-stream" sparkle:edSignature="pmBv4PEfZ56fZuZ/0MWu6iOVctK67Sbi7MMTkCvrsJiZiB6aR/v7Pf7lbGD1jxHbZ/i8bGqvFCQP5IpzollRCw=="/>
+            <enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.3.zip" length="83031506" type="application/octet-stream" sparkle:edSignature="a4Lx2IFo9MUEIeEeiBh1qnh2wthc7uV0dzMc3zTuijyrKctDXUhpBvMNglaccTEvn91dmq5ClapbTaqm4XB4CA=="/>
         </item>
     </channel>
 </rss>
