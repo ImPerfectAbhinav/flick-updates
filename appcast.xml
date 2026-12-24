@@ -3,17 +3,17 @@
     <channel>
         <title>Flick</title>
         <item>
-            <title>1.0.3</title>
-            <pubDate>Thu, 24 Dec 2026 16:06:06 +0530</pubDate>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <title>1.0.4</title>
+            <pubDate>Thu, 24 Dec 2026 22:33:05 +0530</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Flick 1.0.3
+            <description sparkle:format="markdown"><![CDATA[## Flick 1.0.4
 
-- Moves future update delivery to the private GitHub release service.
-]]></description>
-            <enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.3.zip" length="83031506" type="application/octet-stream" sparkle:edSignature="a4Lx2IFo9MUEIeEeiBh1qnh2wthc7uV0dzMc3zTuijyrKctDXUhpBvMNglaccTEvn91dmq5ClapbTaqm4XB4CA=="/>
+- Shows precise-location weather sooner, without waiting for the location name to load.
+- Keeps a recent local forecast visible while Flick refreshes your location and weather.]]></description>
+            <enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.4.zip" length="83213441" type="application/octet-stream" sparkle:edSignature="bFvIuSc7ouWoo0lKAvcSq7tbnx+g/zE6XNDBIqNXTtKrD+eK9ogUtlGv0pla86OGvvlfbURDdDv8hhYkAwBWAw=="/>
         </item>
     </channel>
 </rss>
