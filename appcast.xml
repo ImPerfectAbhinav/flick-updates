@@ -1,19 +1,5 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
-    <channel>
-        <title>Flick</title>
-        <item>
-            <title>1.0.4</title>
-            <pubDate>Thu, 24 Dec 2026 22:33:05 +0530</pubDate>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[## Flick 1.0.4
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.5</title><pubDate>Fri, 25 Dec 2026 00:10:56 +0530</pubDate><sparkle:version>20</sparkle:version><sparkle:shortVersionString>1.0.5</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Flick 1.0.5
 
-- Shows precise-location weather sooner, without waiting for the location name to load.
-- Keeps a recent local forecast visible while Flick refreshes your location and weather.]]></description>
-            <enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.4.zip" length="83213441" type="application/octet-stream" sparkle:edSignature="bFvIuSc7ouWoo0lKAvcSq7tbnx+g/zE6XNDBIqNXTtKrD+eK9ogUtlGv0pla86OGvvlfbURDdDv8hhYkAwBWAw=="/>
-        </item>
-    </channel>
-</rss>
+- Prevents precise-location weather from loading indefinitely when macOS does not provide a location.
+- Improves media skip command handling and keeps rapid commands in order.]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.5.zip" length="83214992" type="application/octet-stream" sparkle:edSignature="8YvIsX6tmXzF5Q6W/Q5mWM/2q09TQtb+72I4X5vS5wn5do8leIBTomX+04y9fCecgfsmM21TexDDVVrmDgINCA=="/></item></channel></rss>
