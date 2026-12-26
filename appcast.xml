@@ -1,5 +1,5 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.8</title><pubDate>Sat, 26 Dec 2026 17:29:03 +0530</pubDate><sparkle:version>23</sparkle:version><sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.8 Hotfix</title><pubDate>Sat, 26 Dec 2026 18:19:26 +0530</pubDate><sparkle:version>24</sparkle:version><sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New
 
 - Short width and short spacing adjustments now move smoothly.
 - Album artwork transitions smoothly between tracks.
@@ -10,4 +10,4 @@
 - Album artwork appears in higher quality than in the previous build.
 - Media artwork is now supported for YouTube, YouTube Music, and other music playing in a browser. Some browser content may still be unsupported.
 - Improved the waveform pattern and made minor UI improvements.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.8.zip" length="84230148" type="application/octet-stream" sparkle:edSignature="nVnj1PbNHdLWXPmmugWSqgi7HGVaw5UfqEpQALqiJtYq/6MY491zl0c3oDDxcieGiIa2ZWY0VFflWjhHaXEnBw=="/></item></channel></rss>
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.9.zip" length="84233625" type="application/octet-stream" sparkle:edSignature="CIADMjp0+GV2PsxffnKrIyTo5hX9KEcDLDUOHh+CLeS5vI1Z9HpRFGaCZVInW3hLneSfcL2JNI9XLsbxXBjyBQ=="/></item></channel></rss>
