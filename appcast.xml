@@ -1,7 +1,13 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.7</title><pubDate>Sat, 26 Dec 2026 06:32:23 +0530</pubDate><sparkle:version>22</sparkle:version><sparkle:shortVersionString>1.0.7</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Flick 1.0.7
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.8</title><pubDate>Sat, 26 Dec 2026 17:29:03 +0530</pubDate><sparkle:version>23</sparkle:version><sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New
 
-- Fixes blue and pink casts in the lock-screen glass clock while preserving artwork reflections.
-- Improves browser and Spotify cover matching and adds a depth wallpaper fallback when artwork is unavailable.
-- Smooths playback indicators and hides lyrics controls during browser playback.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.7.zip" length="84214279" type="application/octet-stream" sparkle:edSignature="e2QJpThY0JZtxNKAocTC2DIZw0sA8jOLX/lN6wAlmB+7nkYNsKF6h6jKjPmejWmdVCWxEIn0IB6CO2eIrUzWDg=="/></item></channel></rss>
+- Short width and short spacing adjustments now move smoothly.
+- Album artwork transitions smoothly between tracks.
+- The current cover stays visible briefly while the next one loads. If no artwork is found, Flick fades to your Mac wallpaper.
+- Animated depth cutouts are now supported in Always-On Display.
+- The waveform takes its color from album artwork while playing and stays white when paused or artwork is unavailable.
+- Media and combined media/event notch pages remain available even when nothing is playing.
+- Album artwork appears in higher quality than in the previous build.
+- Media artwork is now supported for YouTube, YouTube Music, and other music playing in a browser. Some browser content may still be unsupported.
+- Improved the waveform pattern and made minor UI improvements.
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.8.zip" length="84230148" type="application/octet-stream" sparkle:edSignature="nVnj1PbNHdLWXPmmugWSqgi7HGVaw5UfqEpQALqiJtYq/6MY491zl0c3oDDxcieGiIa2ZWY0VFflWjhHaXEnBw=="/></item></channel></rss>
