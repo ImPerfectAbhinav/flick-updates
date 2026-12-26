@@ -1,6 +1,7 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.6</title><pubDate>Fri, 25 Dec 2026 15:40:19 +0530</pubDate><sparkle:version>21</sparkle:version><sparkle:shortVersionString>1.0.6</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Flick 1.0.6
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.7</title><pubDate>Sat, 26 Dec 2026 06:32:23 +0530</pubDate><sparkle:version>22</sparkle:version><sparkle:shortVersionString>1.0.7</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Flick 1.0.7
 
-- Reduces CPU and memory use while Settings is open and during music playback.
-- Reuses depth masks when animated lock-screen artwork loops and skips redundant glass clock rendering.
-- Loads lock-screen artwork on demand. Flick now starts with Settings closed unless you chose otherwise.]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.6.zip" length="83038187" type="application/octet-stream" sparkle:edSignature="ybP5tv4nAKtRSbAkL0zPmFf5JYpn6dr48dhrelFcITM/xh0Ni8p7rOTbilJzvqTxhpxIJZ9zRlfkbVrPmhqBAg=="/></item></channel></rss>
+- Fixes blue and pink casts in the lock-screen glass clock while preserving artwork reflections.
+- Improves browser and Spotify cover matching and adds a depth wallpaper fallback when artwork is unavailable.
+- Smooths playback indicators and hides lyrics controls during browser playback.
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.7.zip" length="84214279" type="application/octet-stream" sparkle:edSignature="e2QJpThY0JZtxNKAocTC2DIZw0sA8jOLX/lN6wAlmB+7nkYNsKF6h6jKjPmejWmdVCWxEIn0IB6CO2eIrUzWDg=="/></item></channel></rss>
