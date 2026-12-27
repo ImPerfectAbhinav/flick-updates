@@ -1,5 +1,9 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.10</title><pubDate>Sun, 27 Dec 2026 19:27:04 +0530</pubDate><sparkle:version>25</sparkle:version><sparkle:shortVersionString>1.0.10</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.10 Hotfix</title><pubDate>Sun, 27 Dec 2026 19:34:32 +0530</pubDate><sparkle:version>26</sparkle:version><sparkle:shortVersionString>1.0.11</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Hotfix
+
+- Removed the native lock screen shortcut from Flick Exclusive.
+
+## What’s New in Flick
 
 **Choose your lock screen**  
 Switch between the native macOS lock screen and Flick Exclusive in settings. Flick Exclusive brings together the glass clock, wallpaper and fullscreen media experience. Switching back restores the native lock screen elements.
@@ -24,4 +28,4 @@ Clock shape sliders respond more smoothly, the media tile transition has been re
 
 **Better media handling**  
 Flick includes improvements to track selection and browser playback, including opening the playing browser tab from the notch media artwork.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.10.zip" length="84596801" type="application/octet-stream" sparkle:edSignature="il/csyQ/R4CKXtp+GMxbT4AOWKnU+gxecychaaIn7ut9DJjbXoNk7gdRwSFo7uJWpopDx44OUhntZU/RER4rDg=="/></item></channel></rss>
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.11.zip" length="84596043" type="application/octet-stream" sparkle:edSignature="GiW+YXcXbaxYeyUd0rqgknvC+Glkfg99x37NpLEwHdFhXPq0r2e9l3StDTIjKpGL+zTTVKhLg+Ffdx8Gs1gQDg=="/></item></channel></rss>
