@@ -1,13 +1,27 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.8 Hotfix</title><pubDate>Sat, 26 Dec 2026 18:19:26 +0530</pubDate><sparkle:version>24</sparkle:version><sparkle:shortVersionString>1.0.8</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.10</title><pubDate>Sun, 27 Dec 2026 19:27:04 +0530</pubDate><sparkle:version>25</sparkle:version><sparkle:shortVersionString>1.0.10</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
 
-- Short width and short spacing adjustments now move smoothly.
-- Album artwork transitions smoothly between tracks.
-- The current cover stays visible briefly while the next one loads. If no artwork is found, Flick fades to your Mac wallpaper.
-- Animated depth cutouts are now supported in Always-On Display.
-- The waveform takes its color from album artwork while playing and stays white when paused or artwork is unavailable.
-- Media and combined media/event notch pages remain available even when nothing is playing.
-- Album artwork appears in higher quality than in the previous build.
-- Media artwork is now supported for YouTube, YouTube Music, and other music playing in a browser. Some browser content may still be unsupported.
-- Improved the waveform pattern and made minor UI improvements.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.9.zip" length="84233625" type="application/octet-stream" sparkle:edSignature="CIADMjp0+GV2PsxffnKrIyTo5hX9KEcDLDUOHh+CLeS5vI1Z9HpRFGaCZVInW3hLneSfcL2JNI9XLsbxXBjyBQ=="/></item></channel></rss>
+**Choose your lock screen**  
+Switch between the native macOS lock screen and Flick Exclusive in settings. Flick Exclusive brings together the glass clock, wallpaper and fullscreen media experience. Switching back restores the native lock screen elements.
+
+**More wallpaper support**  
+Flick follows custom photos, macOS wallpapers and wallpapers from third-party providers. Wallpaper depth now has its own toggle, so you can choose when subjects appear in front of the clock.
+
+**A live glass clock**  
+The wallpaper screen and fullscreen media view share the same glass renderer and clock properties. Adjust refraction, saturation, thickness, dispersion, highlights, blur and more in the properties panel. The resize grip uses the same glass treatment.
+
+**Live wallpaper improvements**  
+Flick can use the native wallpaper layer when depth is off. For accessible third-party video wallpapers, the wallpaper and clock can share playback so the glass responds to moving frames.
+
+**A refined fullscreen media view**  
+Album art sits higher on the screen, with stronger surrounding blur and improved visibility behind the media controls. The clock has more room to extend, and transitions between album art and wallpaper have been refined.
+
+**More control over the lock screen entrance**  
+Choose whether the lock screen uses the animated entrance. When animation is enabled and album art is available, the scene builds from black through the cutout, clock and controls before revealing the background.
+
+**Smoother interactions and transitions**  
+Clock shape sliders respond more smoothly, the media tile transition has been refined, and the latest unlock change removes the separate blurry album-art screen.
+
+**Better media handling**  
+Flick includes improvements to track selection and browser playback, including opening the playing browser tab from the notch media artwork.
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.10.zip" length="84596801" type="application/octet-stream" sparkle:edSignature="il/csyQ/R4CKXtp+GMxbT4AOWKnU+gxecychaaIn7ut9DJjbXoNk7gdRwSFo7uJWpopDx44OUhntZU/RER4rDg=="/></item></channel></rss>
