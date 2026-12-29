@@ -1,31 +1,17 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>1.0.10 Hotfix</title><pubDate>Sun, 27 Dec 2026 19:34:32 +0530</pubDate><sparkle:version>26</sparkle:version><sparkle:shortVersionString>1.0.11</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## Hotfix
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.12</title><pubDate>Tue, 29 Dec 2026 18:06:07 +0530</pubDate><sparkle:version>27</sparkle:version><sparkle:shortVersionString>1.0.12</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
 
-- Removed the native lock screen shortcut from Flick Exclusive.
+**Meet Display**  
+Give your lock screen a bold new look with Display, a clock style that can stretch tall or sit compact. Make it yours with width, spacing and weight controls. Flick remembers your adjustments for each clock style.
 
-## What’s New in Flick
+**Make the clock yours**  
+Choose between glass and solid styles. Shape the glass clock’s glow with Light Effect controls, or customize the solid clock’s color and opacity. You can also dim your wallpaper while keeping the clock visible.
 
-**Choose your lock screen**  
-Switch between the native macOS lock screen and Flick Exclusive in settings. Flick Exclusive brings together the glass clock, wallpaper and fullscreen media experience. Switching back restores the native lock screen elements.
+**Always-On Display**  
+Keep your lock screen in view at a glance. When the screen dims, your glass clock gently becomes solid while the artwork cutout and soft bottom blur remain visible. Set the timer to choose when it appears.
 
-**More wallpaper support**  
-Flick follows custom photos, macOS wallpapers and wallpapers from third-party providers. Wallpaper depth now has its own toggle, so you can choose when subjects appear in front of the clock.
+**Now Playing on the native lock screen**  
+Bring your music controls to the native macOS lock screen with a compact Now Playing tile. Choose its position and glass style in Flick settings.
 
-**A live glass clock**  
-The wallpaper screen and fullscreen media view share the same glass renderer and clock properties. Adjust refraction, saturation, thickness, dispersion, highlights, blur and more in the properties panel. The resize grip uses the same glass treatment.
-
-**Live wallpaper improvements**  
-Flick can use the native wallpaper layer when depth is off. For accessible third-party video wallpapers, the wallpaper and clock can share playback so the glass responds to moving frames.
-
-**A refined fullscreen media view**  
-Album art sits higher on the screen, with stronger surrounding blur and improved visibility behind the media controls. The clock has more room to extend, and transitions between album art and wallpaper have been refined.
-
-**More control over the lock screen entrance**  
-Choose whether the lock screen uses the animated entrance. When animation is enabled and album art is available, the scene builds from black through the cutout, clock and controls before revealing the background.
-
-**Smoother interactions and transitions**  
-Clock shape sliders respond more smoothly, the media tile transition has been refined, and the latest unlock change removes the separate blurry album-art screen.
-
-**Better media handling**  
-Flick includes improvements to track selection and browser playback, including opening the playing browser tab from the notch media artwork.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.11.zip" length="84596043" type="application/octet-stream" sparkle:edSignature="GiW+YXcXbaxYeyUd0rqgknvC+Glkfg99x37NpLEwHdFhXPq0r2e9l3StDTIjKpGL+zTTVKhLg+Ffdx8Gs1gQDg=="/></item></channel></rss>
+Plus, enjoy refinements to album art depth, glass reflections, the waveform and lock screen transitions.
+]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.12.zip" sparkle:edSignature="ppl4YZ9A9YcSfM8aN4Ey6s4bu+soC99CJQacZ7QBXe7Jk5JUYNMsS6ICYWMkZ3USiMquGlRc4tOPYUseu0pkAw==" length="81019209" type="application/octet-stream"/></item></channel></rss>
