@@ -1,17 +1,16 @@
 <?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.12</title><pubDate>Tue, 29 Dec 2026 18:06:07 +0530</pubDate><sparkle:version>27</sparkle:version><sparkle:shortVersionString>1.0.12</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.13</title><pubDate>Wed, 30 Dec 2026 04:37:43 GMT</pubDate><sparkle:version>28</sparkle:version><sparkle:shortVersionString>1.0.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
 
-**Meet Display**  
-Give your lock screen a bold new look with Display, a clock style that can stretch tall or sit compact. Make it yours with width, spacing and weight controls. Flick remembers your adjustments for each clock style.
+**Meet Blood Mode**  
+Give your lock screen a striking new look. Album art and animated covers turn black and white, while the clock and waveform glow red.
 
-**Make the clock yours**  
-Choose between glass and solid styles. Shape the glass clock’s glow with Light Effect controls, or customize the solid clock’s color and opacity. You can also dim your wallpaper while keeping the clock visible.
+**Lyrics that move with your music**  
+Follow along right from your lock screen with animated lyrics. Words light up as they play when precise timing is available, and lyrics stay in view on Always-On Display.
 
-**Always-On Display**  
-Keep your lock screen in view at a glance. When the screen dims, your glass clock gently becomes solid while the artwork cutout and soft bottom blur remain visible. Set the timer to choose when it appears.
+**A better depth effect**  
+See more of your album art come forward. Improved depth detection brings people, animals and parts of the scene in front of your clock for a more immersive lock screen.
 
-**Now Playing on the native lock screen**  
-Bring your music controls to the native macOS lock screen with a compact Now Playing tile. Choose its position and glass style in Flick settings.
+**Album art in motion**  
+Enjoy a gently moving backdrop and smoother transitions as your music changes.
 
-Plus, enjoy refinements to album art depth, glass reflections, the waveform and lock screen transitions.
-]]></description><enclosure url="https://tkpkkfjiubiufvodqbpp.supabase.co/functions/v1/flick-github-updates/Flick-1.0.12.zip" sparkle:edSignature="ppl4YZ9A9YcSfM8aN4Ey6s4bu+soC99CJQacZ7QBXe7Jk5JUYNMsS6ICYWMkZ3USiMquGlRc4tOPYUseu0pkAw==" length="81019209" type="application/octet-stream"/></item></channel></rss>
+Plus, enjoy performance improvements and refinements throughout Flick.]]></description><enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.13/Flick-1.0.13.zip" sparkle:edSignature="EADJA+0at2/kMS6QYzKjBbt9dKnWFiJSzin7V8To4r/V+joLIKrbiuDjWkdYtQefegn+CMZbxSwN5tKZ3zIzCg==" length="82676395" type="application/octet-stream"/></item></channel></rss>
