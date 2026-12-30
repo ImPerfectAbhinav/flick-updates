@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.13 Settings Hotfix</title><pubDate>Wed, 30 Dec 2026 09:55:00 GMT</pubDate><sparkle:version>30</sparkle:version><sparkle:shortVersionString>1.0.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick 1.0.13
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.13 Exclusive Hotfix</title><pubDate>Wed, 30 Dec 2026 11:04:00 GMT</pubDate><sparkle:version>31</sparkle:version><sparkle:shortVersionString>1.0.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick 1.0.13
 
-**Your settings stay yours**  
-Flick now keeps your chosen settings across updates and restarts, including your preferred lock screen mode and clock appearance.
+**A cleaner Exclusive lock screen**  
+Flick’s Exclusive view now keeps native lock screen elements behind your chosen backdrop.
 
-Plus, enjoy refinements to reliability and settings preservation.]]></description><enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.13-settings-hotfix/Flick-1.0.13-settings-hotfix.zip" sparkle:edSignature="NIqxsJMm8w+r74Se6vF2LM8ExQfMxvhPZMalJv8NAmgehwATe9BOIOyq0nWnqfqMtyv66fN9+qIZ3DoKFHseAA==" length="82675400" type="application/octet-stream"/></item></channel></rss>
+Plus, enjoy refinements to lock screen reliability.]]></description><enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.13-exclusive-hotfix/Flick-1.0.13-exclusive-hotfix.zip" sparkle:edSignature="kz1Pll5UwwifzoURiXWVCDqCz49EOfP/eTaojDn4m0VhWDcjl0z+0VDtPGg3Lsib14TAStkjsWZPxoI+gpLMBw==" length="82675392" type="application/octet-stream"/></item></channel></rss>
