@@ -1,16 +1,7 @@
-<?xml version="1.0" standalone="yes"?>
-<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.13</title><pubDate>Wed, 30 Dec 2026 04:37:43 GMT</pubDate><sparkle:version>28</sparkle:version><sparkle:shortVersionString>1.0.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>Flick</title><item><title>Flick 1.0.13 Settings Hotfix</title><pubDate>Wed, 30 Dec 2026 09:55:00 GMT</pubDate><sparkle:version>30</sparkle:version><sparkle:shortVersionString>1.0.13</sparkle:shortVersionString><sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion><sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements><description sparkle:format="markdown"><![CDATA[## What’s New in Flick 1.0.13
 
-**Meet Blood Mode**  
-Give your lock screen a striking new look. Album art and animated covers turn black and white, while the clock and waveform glow red.
+**Your settings stay yours**  
+Flick now keeps your chosen settings across updates and restarts, including your preferred lock screen mode and clock appearance.
 
-**Lyrics that move with your music**  
-Follow along right from your lock screen with animated lyrics. Words light up as they play when precise timing is available, and lyrics stay in view on Always-On Display.
-
-**A better depth effect**  
-See more of your album art come forward. Improved depth detection brings people, animals and parts of the scene in front of your clock for a more immersive lock screen.
-
-**Album art in motion**  
-Enjoy a gently moving backdrop and smoother transitions as your music changes.
-
-Plus, enjoy performance improvements and refinements throughout Flick.]]></description><enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.13/Flick-1.0.13.zip" sparkle:edSignature="EADJA+0at2/kMS6QYzKjBbt9dKnWFiJSzin7V8To4r/V+joLIKrbiuDjWkdYtQefegn+CMZbxSwN5tKZ3zIzCg==" length="82676395" type="application/octet-stream"/></item></channel></rss>
+Plus, enjoy refinements to reliability and settings preservation.]]></description><enclosure url="https://github.com/ImPerfectAbhinav/flick-updates/releases/download/v1.0.13-settings-hotfix/Flick-1.0.13-settings-hotfix.zip" sparkle:edSignature="NIqxsJMm8w+r74Se6vF2LM8ExQfMxvhPZMalJv8NAmgehwATe9BOIOyq0nWnqfqMtyv66fN9+qIZ3DoKFHseAA==" length="82675400" type="application/octet-stream"/></item></channel></rss>
